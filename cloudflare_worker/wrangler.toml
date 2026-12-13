@@ -1,0 +1,16 @@
+name = "diffwalk-worker"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "none"
+
+[env.dev.vars]
+GITHUB_CLIENT_ID = "REPLACE_DEV_CLIENT_ID"
+ALLOWED_REDIRECT_URI = "diffwalk://callback"
+
+[env.prod.vars]
+GITHUB_CLIENT_ID = "REPLACE_PROD_CLIENT_ID"
+ALLOWED_REDIRECT_URI = "https://diffwalk.dev/auth/callback"

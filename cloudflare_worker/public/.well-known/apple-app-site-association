@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["REPLACE_TEAM_ID.dev.diffwalk.app"],
+      "components": [{ "/": "/auth/callback" }]
+    }]
+  }
+}
