@@ -1,0 +1,12 @@
+rust_core/target/
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins*
+cloudflare_worker/node_modules/
+cloudflare_worker/.wrangler/
+cloudflare_worker/.dev.vars
+.env*
+!rust_core/fixtures/*.json
+!rust_core/fixtures/manifest.json
+!PROGRESS.md
+docs/**
